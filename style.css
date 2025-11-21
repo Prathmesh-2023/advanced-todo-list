@@ -1,0 +1,156 @@
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background: #EEEEEE;
+    color: #222831;
+}
+
+header {
+    background: #222831;
+    padding: 20px;
+    color: white;
+}
+
+nav a {
+    text-decoration: none;
+    color: #EEEEEE;
+    margin-right: 20px;
+}
+
+nav a:hover {
+    color: #00ADB5;
+}
+
+section {
+    background: white;
+    width: 92%;
+    max-width: 900px;
+    margin: 25px auto;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+form {
+    display: flex;
+    gap: 12px;
+}
+
+input,
+select {
+    padding: 10px;
+    border: 1px solid #CCC;
+    border-radius: 4px;
+}
+
+button {
+    padding: 10px 16px;
+    background: #00ADB5;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+button:hover {
+    background: #01838A;
+}
+
+.dashboard {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.card {
+    background: #393E46;
+    color: white;
+    padding: 25px;
+    border-radius: 10px;
+    width: 25%;
+    text-align: center;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background: #393E46;
+    color: white;
+    padding: 12px;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+.action-btn {
+    padding: 6px 10px;
+    background: #ddd;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.action-btn:hover {
+    background: #bbb;
+}
+
+/* DARK MODE */
+
+body.dark {
+    background: #1A1D21;
+    color: #EEEEEE;
+}
+
+body.dark header {
+    background: #121417;
+}
+
+body.dark nav a {
+    color: #EEEEEE;
+}
+
+body.dark section {
+    background: #262A2F;
+}
+
+body.dark input,
+body.dark select {
+    background: #1F2226;
+    border-color: #444;
+    color: white;
+}
+
+body.dark button {
+    background: #00ADB5;
+    color: white;
+}
+
+body.dark table {
+    color: #EEEEEE;
+}
+
+body.dark th {
+    background: #33383E;
+    color: #EEEEEE;
+}
+
+body.dark td {
+    border-bottom: 1px solid #444;
+}
+
+body.dark .action-btn {
+    background: #444;
+    color: white;
+}
+
+body.dark .action-btn:hover {
+    background: #555;
+}
+
+body.dark .card {
+    background: #33383E;
+}

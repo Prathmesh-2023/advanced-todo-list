@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header>
+    <h1>Task Manager</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="tasks.html">Tasks</a>
+        <a href="settings.html">Settings</a>
+    </nav>
+</header>
+
+<section>
+    <h2>Add New Task</h2>
+
+    <form id="taskForm">
+        <input type="text" id="taskName" placeholder="Task Name">
+        <select id="taskCategory">
+            <option value="Personal">Personal</option>
+            <option value="Work">Work</option>
+            <option value="Study">Study</option>
+        </select>
+        <input type="date" id="taskDate">
+        <button>Add Task</button>
+    </form>
+</section>
+
+<section>
+    <h2>Task List</h2>
+
+    <div class="controls">
+        <input type="text" id="searchTask" placeholder="Search Tasks...">
+        <select id="filterCategory">
+            <option value="All">All Categories</option>
+            <option value="Personal">Personal</option>
+            <option value="Work">Work</option>
+            <option value="Study">Study</option>
+        </select>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Task</th>
+                <th>Category</th>
+                <th>Date</th>
+                <th>Status</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+
+        <tbody id="taskList"></tbody>
+    </table>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
